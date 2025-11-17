@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f1f1;
+    text-align: center;
+    padding-top: 50px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+form {
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    width: 250px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+ul {
+    list-style: disc;
+    margin-top: 20px;
+    padding-left: 0;
+}
+
+li {
+    font-size: 20px;
+    margin: 5px 0;
+    cursor: pointer;
+}
+
+li.feita {
+    text-decoration: line-through;
+    color: #777;
+}
